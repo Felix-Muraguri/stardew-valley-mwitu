@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://dhw3loko72ass"]
+
+[ext_resource type="Texture2D" uid="uid://i8x08ctodf68" path="res://Sprites/UI/ItemBox.png" id="1_jekwd"]
+[ext_resource type="Script" uid="uid://cw26pskpjssi" path="res://Scripts/tool_button.gd" id="2_vfa5f"]
+[ext_resource type="Texture2D" uid="uid://cojmp27cl2g1y" path="res://Sprites/UI/CornSeed_Icon.png" id="3_pngsy"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_hptm8"]
+font_size = 28
+font_color = Color(1, 1, 0.43137255, 1)
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 6
+shadow_color = Color(0.15294118, 0.15294118, 0.15294118, 0.68235296)
+
+[node name="Tool Button" type="TextureButton" unique_id=634014302]
+custom_minimum_size = Vector2(100, 100)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -83.0
+offset_top = 181.0
+offset_right = 17.0
+offset_bottom = 281.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("1_jekwd")
+stretch_mode = 4
+script = ExtResource("2_vfa5f")
+
+[node name="Icon" type="TextureRect" parent="." unique_id=443155862]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -30.0
+offset_right = 30.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_pngsy")
+
+[node name="QuantityText" type="Label" parent="." unique_id=1519161226]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -32.0
+offset_top = -39.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "20"
+label_settings = SubResource("LabelSettings_hptm8")
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="pressed" from="." to="." method="_on_pressed"]

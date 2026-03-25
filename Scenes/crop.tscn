@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cta5rj8hoiagy"]
+
+[ext_resource type="Script" uid="uid://dgl11uee7g1b2" path="res://Scripts/crop.gd" id="1_7rxg7"]
+
+[node name="Crop" type="Node2D" unique_id=1944735452]
+script = ExtResource("1_7rxg7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=739825845]
